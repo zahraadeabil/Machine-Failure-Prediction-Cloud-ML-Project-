@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.9
+boto3==1.45.5
+ipykernel==7.3.0
+sagemaker==2.189.0
+seaborn==0.13.2

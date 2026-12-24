@@ -1,0 +1,18 @@
+{
+  "training_status": "Completed",
+  "training_seconds": 134.63,
+  "billable_seconds": 135,
+  "instance": "ml.m5.large",
+  "instance_count": 1,
+  "model_bytes": 42554,
+  "model_sha256": "95b2e7d1ec9b65e60bf86a4330ee94e7fc85dca01e221a013c6f102f3a3af213",
+  "hyperparameters": {
+    "eta": "0.1",
+    "eval_metric": "logloss",
+    "max_depth": "4",
+    "num_round": "100",
+    "objective": "binary:logistic",
+    "seed": "42",
+    "subsample": "0.8"
+  }
+}
