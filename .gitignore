@@ -1,0 +1,7 @@
+config.json
+aws_private/
+.ipynb_checkpoints/
+.env
+*.pem
+*.zip
+Batch_Project/
