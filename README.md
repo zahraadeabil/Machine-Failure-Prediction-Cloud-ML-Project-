@@ -1,26 +1,53 @@
 # Machine Failure Prediction
 
-Source: https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset
-Dataset SHA-256: dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e
+## Project Overview
+This project uses machine learning to classify equipment readings as failure or no failure using XGBoost and AWS SageMaker Batch Transform.
 
-## Model and actual results
-Version: ai4i-xgb-95b2e7d1ec9b-t50
-Selected threshold: 0.5
-Model SHA-256: 95b2e7d1ec9b65e60bf86a4330ee94e7fc85dca01e221a013c6f102f3a3af213
-Training instance: ml.m5.large
-Batch instance: ml.m5.large
+## Dataset
+- UCI AI4I 2020 Predictive Maintenance Dataset
+- 10,000 records
+- Licence: CC BY 4.0
+- Source: https://doi.org/10.24432/C5HS5C
+- Dataset SHA-256: `dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e`
 
-Validation settings and results:
+## Technologies
+- Python 3.10.20
+- Pandas and NumPy
+- Scikit-learn
+- Matplotlib and Seaborn
+- Amazon S3
+- AWS SageMaker XGBoost
 
-model,threshold,accuracy,precision_1,recall_1,f1_1,tn,fp,fn,tp,threshold_evaluation_seconds
-majority baseline,,0.966,0.0,0.0,0.0,1449,0,51,0,
-XGBoost,0.5,0.984,0.8461538461538461,0.6470588235294118,0.7333333333333333,1443,6,18,33,0.0083931300000585
-XGBoost,0.3,0.9826666666666668,0.7777777777777778,0.6862745098039216,0.7291666666666666,1439,10,16,35,0.0071059530000638
+## How to Run
+1. Download the project files.
+2. Open `ML_Capstone.ipynb` in AWS SageMaker.
+3. Install the packages listed in `requirements.txt`.
+4. Configure the approved AWS region, S3 bucket and execution role.
+5. Follow the notebook steps for data preparation, training, model selection, deployment and testing.
+6. Complete the cleanup and export the results.
 
+## Model Information
+- Algorithm: XGBoost
+- Training and inference instance: ml.m5.large
+- Deployment: SageMaker Batch Transform
+- Selected threshold: 0.50
+- Model version: ai4i-xgb-95b2e7d1ec9b-t50
+- Saved model: `artifacts/model.tar.gz`
 
-Held-out deployed results:
+## Evaluation Results
 
-model,accuracy,precision_1,recall_1,f1_1,tn,fp,fn,tp
-majority baseline,0.966,0.0,0.0,0.0,1449,0,51,0
-deployed XGBoost,0.986,0.9166666666666666,0.6470588235294118,0.7586206896551724,1446,3,18,33
+| Metric | Result |
+|---|---:|
+| Accuracy | 98.60% |
+| Precision | 91.67% |
+| Recall | 64.71% |
+| F1-score | 75.86% |
 
+## Testing
+Six valid cases and four invalid cases were tested successfully. The saved model was recreated and produced matching predictions.
+
+## Limitations
+The dataset is synthetic and may not represent real equipment. Batch Transform also takes time to start, making it unsuitable for urgent real-time alerts.
+
+## Cleanup
+All Batch Transform jobs were completed and their compute resources were released.
