@@ -1,0 +1,4 @@
+job,status,records,instance,instance_count,job_seconds_including_startup,transform_seconds
+validation,Completed,1500,ml.m5.large,1,249.68,96.565
+test,Completed,1500,ml.m5.large,1,253.375,95.77
+recreation-demo,Completed,6,ml.m5.large,1,252.388,90.615

@@ -1,0 +1,7 @@
+record_index,actual_target,expected,original_cloud_score,recreated_cloud_score,original_class,recreated_class,version,class_match,score_match_1e-6,version_match
+1529,0,valid class and same selected-model prediction,0.0004629805334843,0.0004629805334843,0,0,ai4i-xgb-95b2e7d1ec9b-t50,True,True,True
+8572,0,valid class and same selected-model prediction,0.0003556898154783,0.0003556898154783,0,0,ai4i-xgb-95b2e7d1ec9b-t50,True,True,True
+4330,0,valid class and same selected-model prediction,0.0008873419137671,0.0008873419137671,0,0,ai4i-xgb-95b2e7d1ec9b-t50,True,True,True
+1391,1,valid class and same selected-model prediction,0.9803235530853271,0.9803235530853271,1,1,ai4i-xgb-95b2e7d1ec9b-t50,True,True,True
+3829,1,valid class and same selected-model prediction,0.5615482926368713,0.5615482926368713,1,1,ai4i-xgb-95b2e7d1ec9b-t50,True,True,True
+926,1,valid class and same selected-model prediction,0.9090775847434998,0.9090775847434998,1,1,ai4i-xgb-95b2e7d1ec9b-t50,True,True,True

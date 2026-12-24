@@ -1,0 +1,5 @@
+case,expected,actual,pass,validation_location
+missing field,client rejects before AWS,Missing fields: ['Torque [Nm]']; unexpected fields: [],True,client
+unsupported Type,client rejects before AWS,"Type must be L, M or H.",True,client
+non-numeric value,client rejects before AWS,Torque [Nm] must be numeric.,True,client
+non-finite value,client rejects before AWS,Torque [Nm] must be finite.,True,client
